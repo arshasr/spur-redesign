@@ -2,7 +2,7 @@
 
 A desktop-first hiring assessment prototype for a brand starting a Spur trial. The workspace starts with website chat live and two of four onboarding steps complete.
 
-[View the finalized designs in Figma](https://www.figma.com/design/fwzQr9PoZ8tFG9K2QlfLEq/Spur-Redesign-Arsh?node-id=0-1)
+[Open the live prototype](https://arshasr.github.io/spur-redesign/) · [View the finalized designs in Figma](https://www.figma.com/design/fwzQr9PoZ8tFG9K2QlfLEq/Spur-Redesign-Arsh?node-id=0-1)
 
 The prototype lets a new brand review setup progress, check channel requirements and explore a fictional store before connecting a business account.
 
@@ -25,7 +25,13 @@ npm ci
 npm run dev
 ```
 
-Open the URL Vite prints. For a production check, run `npm run build` and then `npm run preview`. Import this directory as the GitHub repository root and select Vite on Vercel. Build with `npm run build` and serve `dist`. No secrets or server functions are required.
+Open the URL Vite prints. For a production check, run `npm run build` and then `npm run preview`.
+
+## GitHub Pages
+
+In **Settings → Pages**, select **GitHub Actions** as the source. Each push to `main` runs [the deployment workflow](.github/workflows/deploy.yml). It installs locked dependencies with `npm ci`, runs the production build and publishes `dist`. To redeploy manually, use **Actions → Deploy to GitHub Pages → Run workflow**.
+
+Vite serves the app and its assets under `/spur-redesign/`. Update the base in `vite.config.ts` if the repository name changes.
 
 ## Walkthrough
 
